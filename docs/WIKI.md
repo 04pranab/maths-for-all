@@ -621,3 +621,18 @@ Every playable screen has a stable, shareable hash route. Opening a game from th
 | Probability Machine (hidden) | `#probability-machine` | `index.html#probability-machine` |
 
 The menu is the URL without a hash. Unknown or malformed hashes safely resolve to the menu. A route restores the game screen, not an in-progress session snapshot. The Wiki game guide links directly to each active game.
+
+
+---
+
+## Project authorship and citation
+
+**Project author:** [Om Pranab Mohanty](https://orcid.org/0009-0002-1773-971X)
+
+Maths for All is archived on Zenodo:
+
+- **Record:** [https://zenodo.org/records/25268084](https://zenodo.org/records/25268084)
+- **DOI:** [10.5281/zenodo.25268084](https://doi.org/10.5281/zenodo.25268084)
+- **ORCID:** [0009-0002-1773-971X](https://orcid.org/0009-0002-1773-971X)
+
+For citation metadata, see the repository's [CITATION.cff](../CITATION.cff). The DOI identifies the archived project; the ORCID identifies its author.
