@@ -2,6 +2,20 @@
 
 A simple, friendly mathematics learning website built with plain HTML, CSS, and JavaScript.
 
+**Project author:** [Om Pranab Mohanty](https://orcid.org/0009-0002-1773-971X)
+
+## Citation and archive
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25268084.svg)](https://doi.org/10.5281/zenodo.25268084)
+
+Maths for All is archived on Zenodo. If you use, discuss or build upon this project, please cite the archived record:
+
+- **Zenodo record:** [https://zenodo.org/records/25268084](https://zenodo.org/records/25268084)
+- **DOI:** [10.5281/zenodo.25268084](https://doi.org/10.5281/zenodo.25268084)
+- **Author ORCID:** [0009-0002-1773-971X](https://orcid.org/0009-0002-1773-971X)
+
+A machine-readable citation record is provided in [CITATION.cff](CITATION.cff).
+
 Maths for All is designed around a learner-first loop: **try → understand → retry → continue**.
 
 Maths for All is an independent mathematics learning project inspired by inclusive, values-based education. It is not an official initiative of Sri Sathya Sai Vidya Vahini (SSSVV) or the Sri Sathya Sai Central Trust, and no endorsement or formal partnership is claimed. The project's background and educational inspiration are documented on the [Wiki](https://04pranab.github.io/maths-for-all/wiki.html).
