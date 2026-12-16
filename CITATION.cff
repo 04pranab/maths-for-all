@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use or reference Maths for All, please cite the archived project using this DOI."
+title: "Maths for All"
+authors:
+  - family-names: Mohanty
+    given-names: Om Pranab
+    orcid: "https://orcid.org/0009-0002-1773-971X"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25268084"
+url: "https://04pranab.github.io/maths-for-all/"
+type: software
